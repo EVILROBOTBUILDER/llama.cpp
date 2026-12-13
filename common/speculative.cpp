@@ -3509,7 +3509,7 @@ common_speculative * common_speculative_init(common_params_speculative & params,
     });
 
     if (params.draft.probabilistic && params.draft.p_min > 0.0f && uses_p_min) {
-        LOG_WRN("%s: --spec-draft-p-min %.2f stops sampled drafts early, consider setting it to 0 with --spec-draft-sampling probabilistic\n",
+        LOG_INF("%s: --spec-draft-p-min %.2f stops sampled drafts early (kept: on offload backends verify is costly, 0 measured worse)\n",
                 __func__, (double) params.draft.p_min);
     }
 
